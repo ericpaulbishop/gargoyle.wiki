@@ -33,6 +33,8 @@ Key features include:
 ## <a name="technology"></a>Technology
 Gargoyle is based on [OpenWRT](openwrt.org) and written in a combination of C, JavaScript, Shell script, & CSS
 
+Router Hardware support is based on [openwrt](https://wiki.openwrt.org/toh/start) in the first instance and secondarily on [Gargoyle](https://www.gargoyle-router.com/wiki/doku.php?id=supported_routers_-_tested_routers)
+
 ## <a name="development"></a>Development
 ### Major
 Future development effort is directed to the following areas:
