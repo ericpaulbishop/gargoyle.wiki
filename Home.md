@@ -46,12 +46,18 @@ Future development effort is directed to the following areas:
   1. Access via username/password
 
 ### Underway
+The following developments are underway:
 * [WiFi Scanner Plugin](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=14&t=8333&hilit=scanner)
 * [WiFi Compliance by Country](https://github.com/ericpaulbishop/gargoyle/pull/469)
 * [Known Groups](https://github.com/ericpaulbishop/gargoyle/pull/403)
 * [Table Sorting](https://github.com/ericpaulbishop/gargoyle/pull/410)
+* [GUI update](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=7599)
 
 
 ### User Requests
-* Assign DNS by Device
-* 
+Popular user requests include:
+* [Captive Portal](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=633)
+* [Assign DNS by Device](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=6837)
+* [Quota based on time](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=7497)
+* [WiFi Button Support](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=7203)
+* [GUI for VLAN config](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=6230)
