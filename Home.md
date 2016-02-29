@@ -43,7 +43,8 @@ Future development effort is directed to the following areas:
   4. Robust Backup/Restore function
 * **Full IPv6 support.**
 * **Captive portal.**
-  1. Access via username/password
+  1. Configurable landing page
+  2. Access via username/password
 
 ### Underway
 The following developments are underway:
