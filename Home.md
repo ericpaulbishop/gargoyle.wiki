@@ -55,9 +55,15 @@ The following developments are underway:
 
 
 ### User Requests
-Popular user requests include:
+Popular user requests include (ie great development opportunities):
 * [Captive Portal](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=633)
 * [Assign DNS by Device](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=6837)
 * [Quota based on time](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=7497)
 * [WiFi Button Support](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=7203)
 * [GUI for VLAN config](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=6230)
+* [Manual Quota Reset](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=8048)
+* [GUI for wired bridge config](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=6341#p25714)
+* [Logging suspicious behaviour](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=2676)
+* [Different passwords for 2.4GHz & 5GHz](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=5043)
+* [GUI disable Firewall and Bandwidth Monitor](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=7460#p31113)
+* [he.net support](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=7423#p30856)
