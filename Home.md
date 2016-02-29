@@ -16,17 +16,18 @@ Key features include:
 * **USB Storage** shared via CIFS, FTP & NFS
 * **Languages** Arabic, Chinese, Dutch, English, French, German, Norwegian, Polish, Portugese, Russian, Spanish
 * **Email Alerts.**
-* **Tor** support for anonymity
+* **Guest WiFi** isolated from private LAN.
 * **Secure Management** via web or ssh
-* **Wireless Support**
-  * 2.4GHz (B+G & B+G+N)
-  * 5GHz (A & A+N)
-  * Guest WiFi
-* **USB Printer** support
-* **Internet Connectivity** via almost anything.
-* **DNS Servers** configurable
-* **OpenVPN** support
-* **Dynamic DNS** support
+* **Support** for:
+  * **Internet Connectivity** via almost anything.
+  * **Tor** anonymity for all devices or user selected.
+  * **Wireless 2.4GHz** (B+G & B+G+N)
+  * **Wireless 5GHz** (A & A+N)
+  * **USB Printer**
+  * **OpenVPN** as client or server
+  * **Dynamic DNS** as an alternative to hosting via a static IP
+  * **DNS Server** configurable 
+  * **Wake on Lan**
 
 
 ## Technology
