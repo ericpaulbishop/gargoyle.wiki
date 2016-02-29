@@ -9,7 +9,7 @@ Key features include:
 * **Quota Management** by Device, Upload, Download, Date & Time 
 * **Quality of Service Management** by Device, IP, Port, & Protocol.
 * **Access Restrictions** (and exceptions) by Device, Date, Time, IP, Port, Protocol and/or URL
-* **Advertisement Blocking**
+* **Advertisement Blocking** [new](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=14&t=7249&hilit=adblock)
 * **Realtime Monitoring** of
   * Bandwidth by Device, Date, Time, QoS
   * Website visitation and Search terms
@@ -34,6 +34,7 @@ Key features include:
 Gargoyle is based on [OpenWRT](openwrt.org) and written in a combination of C, JavaScript, Shell script, & CSS
 
 ## Development
+### Major
 Future development effort is directed to the following areas:
 * **Automated Test Suite & Upgrade Process**
   1. Automated build process. Evaluate travis-ci
@@ -43,3 +44,14 @@ Future development effort is directed to the following areas:
 * **Full IPv6 support.**
 * **Captive portal.**
   1. Access via username/password
+
+### Underway
+* [WiFi Scanner Plugin](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=14&t=8333&hilit=scanner)
+* [WiFi Compliance by Country](https://github.com/ericpaulbishop/gargoyle/pull/469)
+* [Known Groups](https://github.com/ericpaulbishop/gargoyle/pull/403)
+* [Table Sorting](https://github.com/ericpaulbishop/gargoyle/pull/410)
+
+
+### User Requests
+* Assign DNS by Device
+* 
