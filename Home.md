@@ -36,5 +36,10 @@ Gargoyle is based on [OpenWRT](openwrt.org) and written in a combination of C, J
 ## Development
 Future development effort is directed to the following areas:
 * **Automated Test Suite & Upgrade Process**
+  1. Automated build process. Evaluate travis-ci
+  2. Virtual x86 target as test environment
+  3. Robust Preserve Settings function
+  4. Robust Backup/Restore function
 * **Full IPv6 support.**
 * **Captive portal.**
+  1. Access via username/password
