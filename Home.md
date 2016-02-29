@@ -2,9 +2,8 @@
 
 **Gargoyle** is Open Source software with advanced tools for monitoring, securing and controlling a home network while remaining easier to use than any default router firmware.
 
-[Development](#development) : [Documentation](https://www.gargoyle-router.com/documentation.php) : [Download](https://www.gargoyle-router.com/download.php) : [Features](#features) : [Forum](https://www.gargoyle-router.com/phpbb/index.php) : [Website](www.gargoyle-router.com)
+[Development](#development) : [Documentation](https://www.gargoyle-router.com/documentation.php) : [Download](https://www.gargoyle-router.com/download.php) : [Forum](https://www.gargoyle-router.com/phpbb/index.php) : [Website](www.gargoyle-router.com)
 
-## <a name="features"></a>Features
 Key features include:
 * **Quota Management** by Device, Upload, Download, Date & Time 
 * **Quality of Service Management** by Device, IP, Port, & Protocol.
