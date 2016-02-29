@@ -55,7 +55,8 @@ The following developments are underway:
 
 
 ### User Requests
-Popular user requests include (ie great development opportunities):
+Popular user requests include:
+(ie great development opportunities)
 * [Captive Portal](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=633)
 * [Assign DNS by Device](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=6837)
 * [Quota based on time](https://www.gargoyle-router.com/phpbb/viewtopic.php?f=13&t=7497)
