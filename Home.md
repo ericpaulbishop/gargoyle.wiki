@@ -2,7 +2,7 @@
 
 **Gargoyle** is Open Source software with advanced tools for monitoring, securing and controlling a home network while remaining easier to use than any default router firmware.
 
-[Features](Home#Features) : [Technology](Home#Technology) : [Development](Home#Development)
+[Features](wiki#features) : [Technology](wiki#technology) : [Development](wiki#development)
 
 ## Features
 Key features include:
