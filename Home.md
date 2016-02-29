@@ -2,9 +2,9 @@
 
 **Gargoyle** is Open Source software with advanced tools for monitoring, securing and controlling a home network while remaining easier to use than any default router firmware.
 
-[Features](wiki#features) : [Technology](wiki#technology) : [Development](wiki#development)
+[Features](#features) : [Technology](#technology) : [Development](#development)
 
-## Features
+## <a name="features"></a>Features
 Key features include:
 * **Quota Management** by Device, Upload, Download, Date & Time 
 * **Quality of Service Management** by Device, IP, Port, & Protocol.
@@ -30,10 +30,10 @@ Key features include:
   * **Wake on Lan**
 
 
-## Technology
+## <a name="technology"></a>Technology
 Gargoyle is based on [OpenWRT](openwrt.org) and written in a combination of C, JavaScript, Shell script, & CSS
 
-## Development
+## <a name="development"></a>Development
 ### Major
 Future development effort is directed to the following areas:
 * **Automated Test Suite & Upgrade Process**
